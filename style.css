@@ -1,0 +1,170 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.section
+{
+    display: flex;
+}
+.content
+{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid #E0E2E4;
+}
+.h1s
+{
+    font-size: 23px;
+}
+svg
+{
+    width: 100px;
+    height: 100px;
+}
+.blue
+{
+    color: blue;
+}
+.sidelog
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    border-left: 2px solid #E0E2E4;
+    border-bottom:2px solid #E0E2E4;
+    zoom: 150%;
+
+}
+.logo_text
+{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 350px;
+}
+.img
+{
+    height: 100%;
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.meta
+{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+}
+.img img
+{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.box
+{
+    height: 70%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:10px
+}
+.input
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.create
+{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.userin
+{
+    padding: 15px;
+}
+input
+{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+span
+{
+    color: #005FD5;
+}
+.createbtn
+{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #0064E0;
+    color:#0064E0;
+    background: none;
+}
+.createbtn:hover
+{
+    color: white;
+    background-color: #005FD5;
+    cursor: pointer;
+}
+.logbtn
+{
+    color: white;
+    background-color: #005FD5;
+    cursor: pointer;
+}
+.forgetbtn
+{
+    border: none;
+    text-align: center;
+    background: none;
+}
+.btn
+{
+    display: flex;
+    flex-direction: column;
+}
+.foot
+{
+    display: flex;
+    justify-content: center;
+}
+.about
+{
+    margin-top: 10px;
+}
+p
+{
+    color: gray;
+    padding: 5px;
+}
+@media screen and (max-width: 1000px) {
+   .content
+   {
+        display: none;
+   }
+   .section
+   {
+        justify-content: center;
+   }
+   .sidelog
+   {
+        border: none;
+        width: 100%;
+   }
+   body  
+   {
+     zoom: 125%;
+   }
+}
